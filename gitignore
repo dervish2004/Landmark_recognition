@@ -1,0 +1,33 @@
+# Ignore model files
+models/
+*.pb
+*.h5
+*.pt
+*.tar.gz
+
+# Ignore results/output
+results/
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore virtual environments
+venv/
+env/
+.venv/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore logs
+*.log
+
+# Ignore temporary files
+*.tmp
+*.temp
